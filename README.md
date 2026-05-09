@@ -34,9 +34,10 @@ No backend, API calls, or database are used.
 ## GitHub Pages
 
 This project is ready for GitHub Pages through
-`.github/workflows/deploy.yml`. The Vite base path is automatically set to
-`/tes-bahan-blesscomn-versi-web/` only during GitHub Actions builds, so local
-development still runs from `/`.
+`.github/workflows/deploy.yml`. The Vite base path is automatically derived
+from the GitHub repository name during GitHub Actions builds, so the same
+codebase can be deployed to either the source repo or a dedicated deploy repo.
+Local development still runs from `/`.
 
 ## Structure
 
